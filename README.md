@@ -51,21 +51,10 @@ Data validation includes:
 
 Power BI dashboard screenshots and the `.pbix` file will be added as the dashboard development is completed.
 
-## Project Status
-
-In Progress — SQL data preparation, warehouse development, and validation have been completed. Dashboard development is ongoing.
-
 ## Disclaimer
 
-This is a portfolio project using a publicly available dataset. It is not affiliated with Avora.
-
-## Author
+This is a portfolio project using a publicly available dataset.
 
 ## Author
 
 **Dewi**
-
-Bachelor of Information Systems  
-Universitas Amikom Yogyakarta
-
-Interests: Data Analytics, Business Intelligence, and Operational Reporting.
