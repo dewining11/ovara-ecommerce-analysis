@@ -1,7 +1,7 @@
 # Power BI Dashboard
 
 This folder contains the Power BI dashboard developed
-for the Avora Brazilian E-Commerce Data Analysis project.
+for the Avora E-Commerce Data Analysis project.
 
 ## Dashboard Contents
 
