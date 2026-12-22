@@ -1,8 +1,8 @@
-# Olist Data Warehouse Documentation
+# Avora Data Warehouse Documentation
 
 ## 1. Overview
 
-The Olist project uses SQL Server to organize e-commerce data into a structured data warehouse.
+The Avora project uses SQL Server to organize e-commerce data into a structured data warehouse.
 
 ## 2. Data Architecture
 
