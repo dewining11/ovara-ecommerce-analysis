@@ -4,7 +4,7 @@ An end-to-end data analytics project using SQL Server and Power BI to explore Br
 
 ## Project Overview
 
-This project uses the Avora Brazilian E-Commerce public dataset to build a structured data pipeline and develop interactive dashboards for business and operational monitoring.
+This project uses the Olist Brazilian E-Commerce public dataset to build a structured data pipeline and develop interactive dashboards for business and operational monitoring.
 
 ## Objectives
 
