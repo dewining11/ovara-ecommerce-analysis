@@ -5,8 +5,6 @@ An end-to-end data analytics project using Microsoft SQL Server and Power BI to 
 ## Project Overview
 
 Avora is a portfolio project built using the Brazilian E-Commerce Public Dataset by Olist.
-File PBIX = https://drive.google.com/file/d/1HZebHeAU_uW-CjU1YjNReBKKXoGJIJ2B/view?usp=sharing 
-
 The project demonstrates a data analytics workflow, starting from data preparation and transformation in SQL Server to data validation, data modeling, and interactive dashboard development in Power BI.
 
 ## Objectives
