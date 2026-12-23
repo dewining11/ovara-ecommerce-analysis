@@ -207,6 +207,6 @@ Marketplace Management, Business Development, Vendor Management.
 
 ---
 
-**Project:** Avora – Brazilian E-Commerce Data Analysis
+**Project:** Avora E-Commerce Data Analysis
 
-**Dataset Source:** Brazilian E-Commerce Public Dataset by Olist.
+**Dataset Source:** Olist Brazilian E-Commerce Public Dataset by Olist.
