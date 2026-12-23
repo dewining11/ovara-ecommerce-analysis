@@ -93,9 +93,5 @@ This is an independent portfolio project using a publicly available dataset from
 
 ## Author
 
-**Dewi Ayu Murtiningsih**
-
-Bachelor of Information Systems  
-Universitas Amikom Yogyakarta
-
+**Dewi**
 Interests: Data Analytics, Business Intelligence, and Operational Reporting.
